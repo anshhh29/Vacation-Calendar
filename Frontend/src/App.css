@@ -1,0 +1,14 @@
+body {
+  display: flex;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.ml-64 {
+  margin-left: 16rem; /* Adjust according to the width of your sidebar */
+}
